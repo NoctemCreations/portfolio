@@ -59,6 +59,16 @@ nav a.l:hover,nav a.l:focus-visible{color:#fff;text-decoration:underline;text-un
 .facts div{border-top:3px solid var(--acc);padding-top:8px}
 .facts b{display:block;font:700 clamp(26px,3vw,34px) Sora,sans-serif;white-space:nowrap}
 .facts span{color:var(--mute);font-size:14px}
+.shots{grid-column:1/-1;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:4px 0 0;padding:0!important;list-style:none}
+.shots.lead{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shots.lead li:first-child{grid-column:1/-1}
+.shots li{margin:0}
+.shots figure{margin:0}
+.shots a{display:block;border-radius:8px}
+.shots a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.shots img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--night)}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.4}
+.credit{grid-column:1/-1;font-size:13px;color:var(--mute);margin:0}
 .alt{background:color-mix(in srgb,var(--sup) 7%,var(--bg))}
 .skills{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .skills h3{margin-bottom:10px}
@@ -125,6 +135,25 @@ footer{background:var(--night);color:#9d95b5;font-size:14px;padding:20px max(5vw
           <div><b>Unity</b><span>C# engine</span></div>
           <div><b>2026</b><span>Steam release</span></div>
         </div>
+        <ul class="shots" aria-label="Vice: Magic City Mayhem screenshots">
+          <li><figure>
+            <a href="images/vice/vice-katana-pickup.jpg"><img src="images/vice/vice-katana-pickup.jpg" width="1280" height="720" loading="lazy" alt="Vice: Magic City Mayhem in-game: the player picks up the Enforcer's Katana in a bar while a dialogue box describes the weapon, with the life, weapon, key and cash HUD across the top"></a>
+            <figcaption>Item pickups and the HUD</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="images/vice/vice-nightclub-fight.jpg"><img src="images/vice/vice-nightclub-fight.jpg" width="1280" height="720" loading="lazy" alt="The player swings a katana on a neon checkered nightclub floor lined with velvet ropes, with security guards closing in"></a>
+            <figcaption>Nightclub combat</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="images/vice/vice-maulmart-street.jpg"><img src="images/vice/vice-maulmart-street.jpg" width="1280" height="720" loading="lazy" alt="Top-down city street in front of the MaulMart convenience store, with the player and a passerby out front"></a>
+            <figcaption>Exploring Magic City</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="images/vice/vice-neighborhood.jpg"><img src="images/vice/vice-neighborhood.jpg" width="1280" height="720" loading="lazy" alt="Top-down residential street with orange-roofed houses, a pool and characters walking the road"></a>
+            <figcaption>The overworld</figcaption>
+          </figure></li>
+        </ul>
+        <p class="credit">Screenshots from the game's Steam store page. © 2026 Jurassic Sunset Games.</p>
       </article>
 
       <article class="proj">
@@ -135,7 +164,23 @@ footer{background:var(--night);color:#9d95b5;font-size:14px;padding:20px max(5vw
           <li>Ran stakeholder updates with the NASA client</li>
           <li>Fixed bugs, contributed art and reviewed in-game text</li>
         </ul>
+        <ul class="shots lead" aria-label="3,2,1 Launch! screenshots">
+          <li><figure>
+            <a href="images/nasa-lsp/nasa-lsp-character-select.jpg"><img src="images/nasa-lsp/nasa-lsp-character-select.jpg" width="1268" height="950" loading="lazy" alt="3,2,1 Launch! character select: Ally the alligator stands on a glowing pedestal in space next to a bio card about Florida alligators"></a>
+            <figcaption>Character select, with animals from the Cape Canaveral Wildlife Refuge</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="images/nasa-lsp/nasa-lsp-new-mission.jpg"><img src="images/nasa-lsp/nasa-lsp-new-mission.jpg" width="942" height="711" loading="lazy" alt="Mission briefing over a conference table: a prompt reads, Let's start a new mission! We must review our options and build a new contract, with Proceed and Return buttons"></a>
+            <figcaption>Mission briefing</figcaption>
+          </figure></li>
+          <li><figure>
+            <a href="images/nasa-lsp/nasa-lsp-trajectory.jpg"><img src="images/nasa-lsp/nasa-lsp-trajectory.jpg" width="942" height="711" loading="lazy" alt="Trajectory mini game intro in a conference room, asking the player to help the engineers by drawing a path for the launch vehicle to follow"></a>
+            <figcaption>Trajectory mini game</figcaption>
+          </figure></li>
+        </ul>
+        <p class="credit">Screenshots from the <i>3,2,1 Launch!</i> App Store listing. © NASA.</p>
         <ul class="tags"><li>Client project</li><li>Mobile</li><li>Published</li></ul>
+        <a class="go" href="https://apps.apple.com/us/app/3-2-1-launch/id6471444553" rel="noopener">View on the App Store</a>
       </article>
 
       <article class="proj">
